@@ -3,7 +3,8 @@
 Fresh bench 2026-12-19 vs lean prep, md5 identical:
 LF 400k tie 303 vs 300ms, CRLF 200k 161 vs 238ms,
 quoted 100k 188 vs 202ms; edges empty/header/blank/
-no-trailing/CRLF all exact. Scan avoids split array.
+no-trailing/CRLF all exact. Scan avoids the split array
+and its per-row string retention beyond the Set itself.
 """
 
 import os
